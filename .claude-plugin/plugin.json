@@ -1,0 +1,9 @@
+{
+  "name": "task-time-estimator",
+  "displayName": "Task Time Estimator",
+  "version": "0.1.0",
+  "description": "Estimates how long a task will take before Claude starts, tracks live progress in the statusline, and calibrates future estimates against your actual task history.",
+  "author": { "name": "Azeem" },
+  "hooks": "./hooks/hooks.json",
+  "commands": ["./commands/"]
+}
