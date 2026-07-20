@@ -2,8 +2,12 @@
   "name": "task-time-estimator",
   "displayName": "Task Time Estimator",
   "version": "0.1.0",
-  "description": "Estimates how long a task will take before Claude starts, tracks live progress in the statusline, and calibrates future estimates against your actual task history.",
-  "author": { "name": "Azeem" },
+  "description": "Estimates how long a task will take before Claude starts, tracks live progress in the statusline, and calibrates future estimates against your actual task history. Requires Python 3.8+ on PATH.",
+  "author": { "name": "Azeem", "email": "azeem@revolvinggames.com" },
+  "license": "MIT",
+  "repository": "https://github.com/AzeemullahRg/task-time-estimator",
+  "homepage": "https://github.com/AzeemullahRg/task-time-estimator#readme",
+  "keywords": ["time", "estimation", "progress", "statusline", "hooks", "python"],
   "hooks": "./hooks/hooks.json",
   "commands": ["./commands/"]
 }

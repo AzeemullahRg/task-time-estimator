@@ -1,0 +1,13 @@
+{
+  "name": "azeem-tools",
+  "owner": { "name": "Azeem", "email": "azeem@revolvinggames.com" },
+  "description": "Claude Code plugins by AzeemullahRg",
+  "plugins": [
+    {
+      "name": "task-time-estimator",
+      "source": "./",
+      "description": "Estimates task duration up front, tracks live progress in the statusline, and calibrates against your task history. Requires Python 3.8+.",
+      "strict": true
+    }
+  ]
+}

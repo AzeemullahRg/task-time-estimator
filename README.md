@@ -23,23 +23,35 @@ State lives in `~/.claude/task-timer/` (`sessions/*.json` for live state,
 
 ## Install
 
-Load the plugin when starting Claude Code:
+Requires **Python 3.8+ on PATH**. No third-party dependencies.
 
-```powershell
-claude --plugin-dir D:\work\task-time-estimator
+In Claude Code:
+
+```
+/plugin marketplace add AzeemullahRg/task-time-estimator
+/plugin install task-time-estimator@azeem-tools
 ```
 
-Add the statusline to `~/.claude/settings.json` (a plugin cannot do this itself):
+Then run `/timer-setup` once — it adds the live statusline to your
+`~/.claude/settings.json` (plugins can't ship a statusline themselves; this
+command writes the config for you and asks first if you already have one).
+
+### Local development install
+
+```powershell
+git clone https://github.com/AzeemullahRg/task-time-estimator
+claude --plugin-dir ./task-time-estimator
+```
+
+Or add the statusline manually to `~/.claude/settings.json`:
 
 ```json
 "statusLine": {
   "type": "command",
-  "command": "python \"D:/work/task-time-estimator/scripts/statusline.py\"",
+  "command": "python \"<absolute-path-to-plugin>/scripts/statusline.py\"",
   "refreshInterval": 1
 }
 ```
-
-Requires Python 3.7+ on PATH. No third-party dependencies.
 
 ## Statusline examples
 
